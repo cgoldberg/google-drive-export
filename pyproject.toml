@@ -24,7 +24,7 @@ classifiers = [
     "Programming Language :: Python :: 3.15",
 ]
 dependencies = [
-    "google-api-python-client==2.201.0",
+    "google-api-python-client==2.202.0",
     "google-auth-httplib2==0.4.4",
     "google-auth-oauthlib==1.5.0",
 ]
@@ -39,7 +39,7 @@ download = "https://pypi.org/project/google-drive-export"
 
 [dependency-groups]
 lint = [
-    "ruff==0.17.4",
+    "ruff==0.17.6",
 ]
 validate = [
     "validate-pyproject[all]==0.27",
